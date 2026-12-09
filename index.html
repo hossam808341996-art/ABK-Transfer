@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0a0b0c">
-  <meta name="description" content="ABK Transfer — نقل الملفات والمجلدات بين أجهزتك بسرعة وبشكل مباشر أو عبر مسار آمن عند الحاجة.">
-  <title>ABK Transfer — نقل ملفات ومجلدات بين الأجهزة</title>
+  <meta name="description" content="TR — Fast and secure file and folder transfer between your devices.">
+  <title>TR — File Transfer</title>
   <link rel="preload" as="video" type="video/mp4" href="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261005_115944_095d91d4-030f-4e82-b42b-a388c0816d24.mp4">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0b0c'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%23D6523A' stroke-width='3' stroke-dasharray='106 52' transform='rotate(-18 32 32)'/%3E%3Cpath d='M18 42 27 20h5l7 22h-5l-2-6h-7l-2 6h-5Zm8.5-11h4L28.5 25l-2 6Zm14.5-11h5v9l7-9h6l-8 10 9 12h-6l-8-11v11h-5V20Z' fill='%23F7F5EF'/%3E%3C/svg%3E">
   <style>
@@ -16,15 +16,15 @@
 *{box-sizing:border-box}html,body{width:100%;height:100%}body{margin:0;background:#0a0b0c;overflow:hidden;color:var(--cream);font-family:UI,system-ui,sans-serif;font-kerning:none;font-variant-ligatures:none;font-feature-settings:normal;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:geometricPrecision}
 button,input{font:inherit}.frame{position:fixed;inset:0;overflow:hidden;background:#0a0b0c}.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#0a0b0c}.tint{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,rgba(0,0,0,.118) 0%,rgba(0,0,0,.092) 11%,rgba(0,0,0,.083) 20%,rgba(0,0,0,.079) 29%,rgba(0,0,0,.014) 37.5%,rgba(0,0,0,.016) 46%,rgba(0,0,0,.043) 55%,rgba(0,0,0,.058) 64%,rgba(0,0,0,.062) 73%,rgba(0,0,0,.080) 81%,rgba(0,0,0,.090) 90%,rgba(0,0,0,.095) 100%),linear-gradient(90deg,rgba(0,0,0,.38),rgba(0,0,0,.02) 35%,rgba(0,0,0,.02) 65%,rgba(0,0,0,.38))}.grain{position:absolute;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.23'/%3E%3C/svg%3E")}
 .stage{position:absolute;inset:0;overflow:hidden}.topbar{position:absolute;z-index:20;top:max(20px,env(safe-area-inset-top));left:max(26px,env(safe-area-inset-left));right:max(26px,env(safe-area-inset-right));height:54px;display:flex;align-items:center;justify-content:space-between}.brand{border:0;background:transparent;color:var(--cream);display:flex;align-items:center;gap:11px;padding:0;cursor:pointer;text-align:left}.brand-mark{width:42px;height:42px;color:var(--accent);filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}.brand-copy{display:flex;align-items:flex-end;gap:8px;direction:ltr}.brand-copy b{font:800 20px/1 Display,system-ui,sans-serif;letter-spacing:.04em}.brand-copy small{font:700 8px/1 UI,system-ui,sans-serif;letter-spacing:.28em;opacity:.72;margin-bottom:2px}.top-status{direction:ltr;display:flex;align-items:center;gap:9px;font:700 9px/1 UI,system-ui,sans-serif;letter-spacing:.22em;color:rgba(247,245,239,.72)}.status-dot,.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(214,82,58,.12)}
-.view{position:absolute;inset:0}.hidden{display:none!important}.home-view{direction:ltr}.eyebrow{position:absolute;left:0;top:9.4vh;width:100%;margin:0;text-align:center;text-transform:uppercase;font:700 clamp(8px,.58vw,11px)/1 UI,system-ui,sans-serif;letter-spacing:.304em;text-indent:.304em;color:var(--cream);text-shadow:0 1px 3px rgba(0,0,0,.45)}.headline{position:absolute;left:0;top:11.2vh;width:100%;margin:0;text-align:center;text-transform:uppercase;font:800 clamp(48px,4.82vw,78px)/.86 Display,system-ui,sans-serif;word-spacing:.0436em;color:var(--cream);text-shadow:0 15px 36px rgba(0,0,0,.50)}.headline span{display:block;white-space:nowrap;letter-spacing:-.012em}.center-mark{position:absolute;left:50%;top:61%;width:52px;height:52px;transform:translate(-50%,-50%);overflow:visible}.feature{position:absolute;top:68.5%;width:min(28vw,360px);color:var(--white)}.f-left{right:calc(50% + clamp(82px,9vw,145px));text-align:right}.f-right{left:calc(50% + clamp(82px,9vw,145px));text-align:left}.feature-icon{display:block;width:35px;height:38px;margin-bottom:17px}.f-left .feature-icon{margin-left:auto;margin-right:-4px}.f-right .feature-icon{margin-right:auto;margin-left:-3px}.feature h2{margin:0 0 9px;font:700 clamp(17px,1.45vw,23px)/1.02 UI,system-ui,sans-serif;letter-spacing:-.018em;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.4)}.feature h2 span{display:block}.feature p{direction:rtl;margin:0;font:400 clamp(11px,.95vw,14px)/1.4 UI,system-ui,sans-serif;color:var(--ink);text-shadow:0 1px 3px rgba(0,0,0,.35)}.home-actions{position:absolute;left:50%;bottom:4.4vh;transform:translateX(-50%);display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(520px,76vw);direction:rtl}.action{min-height:64px;border:1px solid rgba(247,245,239,.32);background:rgba(5,6,7,.58);backdrop-filter:blur(10px);color:var(--cream);padding:10px 15px;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:11px;text-align:right;cursor:pointer;transition:.2s}.action:hover{background:rgba(9,10,11,.76);border-color:rgba(247,245,239,.58)}.action-primary{border-color:rgba(214,82,58,.72);box-shadow:inset 0 -2px 0 var(--accent)}.action-num{grid-row:1/3;align-self:center;color:var(--accent);font:700 10px/1 UI;letter-spacing:.15em}.action b{font:700 16px/1.05 UI}.action small{font:400 11px/1.25 UI;color:var(--muted)}.rail-label{position:absolute;right:22px;top:50%;z-index:3;transform:translateY(-50%) rotate(90deg) translateX(50%);transform-origin:right top;direction:ltr;font:700 7px/1 UI;letter-spacing:.24em;color:rgba(247,245,239,.42);white-space:nowrap}
-.operation-view{z-index:10;display:grid;place-items:center;padding:max(86px,calc(env(safe-area-inset-top) + 74px)) 22px max(22px,env(safe-area-inset-bottom));direction:rtl}.operation-shell{width:min(980px,92vw);max-height:calc(100vh - 116px);overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(247,245,239,.35) transparent;background:linear-gradient(180deg,rgba(9,10,11,.74),rgba(9,10,11,.60));border:1px solid rgba(247,245,239,.22);backdrop-filter:blur(16px);box-shadow:0 28px 80px rgba(0,0,0,.36);padding:26px}.operation-head{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:start;margin-bottom:20px}.back{border:0;background:none;color:var(--cream);cursor:pointer;padding:3px 0;font:700 12px/1 UI;letter-spacing:.08em}.back span{color:var(--accent);margin-right:5px}.op-kicker,.label{display:block;direction:ltr;text-align:right;font:700 8px/1 UI;letter-spacing:.25em;color:var(--accent);margin-bottom:8px}.operation-head h2{margin:0;max-width:720px;font:800 clamp(27px,3.4vw,54px)/.95 Display,UI,sans-serif;text-transform:uppercase;color:var(--cream)}.code-box{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;display:flex;align-items:end;justify-content:space-between;gap:18px}.code{direction:ltr;text-align:left;font:800 clamp(40px,6vw,76px)/.9 Display,system-ui,sans-serif;letter-spacing:.14em;color:var(--cream);font-variant-numeric:tabular-nums}.code-actions,.picker-actions{display:flex;gap:8px;flex-wrap:wrap}.mini-btn,.cta{border:1px solid var(--line);background:var(--cream);color:#111315;min-height:40px;padding:9px 14px;font:700 12px/1 UI;cursor:pointer;transition:.18s}.mini-btn:hover,.cta:hover{transform:translateY(-1px)}.mini-btn.ghost,.cta.secondary{background:rgba(8,9,10,.52);color:var(--cream)}.status-line{min-height:44px;display:flex;align-items:center;gap:10px;color:var(--ink);font:400 13px/1.4 UI;border-bottom:1px solid rgba(247,245,239,.12)}.dot{background:#c79760}.dot.on{background:var(--ok);box-shadow:0 0 0 5px rgba(135,215,177,.12)}.dropzone{margin-top:17px;min-height:200px;border:1px dashed rgba(247,245,239,.34);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;padding:24px;transition:.2s;background:rgba(0,0,0,.16)}.dropzone.drag{border-color:var(--accent);background:rgba(214,82,58,.09)}.dropzone.disabled{opacity:.46}.upload-symbol{width:58px;height:58px;border:1px solid rgba(247,245,239,.33);display:grid;place-items:center;position:relative}.upload-symbol span,.upload-symbol i{position:absolute;background:var(--cream);display:block}.upload-symbol span{width:22px;height:2px}.upload-symbol i{height:22px;width:2px}.drop-copy b{display:block;font:700 18px/1.1 UI;margin-bottom:7px}.drop-copy small,.receive-tools small{display:block;color:var(--muted);font:400 12px/1.45 UI}.cta:disabled,.mini-btn:disabled{opacity:.35;cursor:not-allowed;transform:none}.queue{display:grid;gap:8px;margin-top:13px}.file-card{border:1px solid rgba(247,245,239,.16);background:rgba(0,0,0,.28);padding:12px 14px}.file-row{display:flex;align-items:center;justify-content:space-between;gap:14px}.file-main{min-width:0}.file-main b{display:block;max-width:640px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 13px/1.25 UI}.file-main small{color:var(--muted);font:400 10px/1.2 UI}.file-badge{white-space:nowrap;color:var(--ink);font:700 10px/1 UI}.bar{height:3px;background:rgba(247,245,239,.12);margin-top:10px;overflow:hidden}.bar i{display:block;width:0;height:100%;background:var(--accent);transition:width .15s}.download{display:inline-block;margin-top:9px;color:var(--cream);border-bottom:1px solid var(--accent);text-decoration:none;font:700 11px/1.2 UI;padding-bottom:2px}.join-block{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}.join-row{display:grid;grid-template-columns:1fr auto;gap:10px}.join-row input{direction:ltr;width:100%;height:66px;border:1px solid rgba(247,245,239,.36);background:rgba(0,0,0,.30);outline:none;color:var(--cream);text-align:center;font:800 clamp(30px,5vw,55px)/1 Display;letter-spacing:.18em}.join-row input:focus{border-color:var(--accent)}.receive-tools{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0 8px}.receive-tools b{display:block;font:700 18px/1.1 UI;margin-bottom:5px}.toast{position:fixed;z-index:99;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translate(-50%,18px);opacity:0;pointer-events:none;background:#111315;border:1px solid rgba(247,245,239,.24);color:var(--cream);padding:11px 15px;font:700 12px/1.2 UI;transition:.2s;box-shadow:0 12px 35px rgba(0,0,0,.35)}.toast.show{opacity:1;transform:translate(-50%,0)}
+.view{position:absolute;inset:0}.hidden{display:none!important}.home-view{direction:ltr}.eyebrow{position:absolute;left:0;top:9.4vh;width:100%;margin:0;text-align:center;text-transform:uppercase;font:700 clamp(8px,.58vw,11px)/1 UI,system-ui,sans-serif;letter-spacing:.304em;text-indent:.304em;color:var(--cream);text-shadow:0 1px 3px rgba(0,0,0,.45)}.headline{position:absolute;left:0;top:11.2vh;width:100%;margin:0;text-align:center;text-transform:uppercase;font:800 clamp(48px,4.82vw,78px)/.86 Display,system-ui,sans-serif;word-spacing:.0436em;color:var(--cream);text-shadow:0 15px 36px rgba(0,0,0,.50)}.headline span{display:block;white-space:nowrap;letter-spacing:-.012em}.center-mark{position:absolute;left:50%;top:61%;width:52px;height:52px;transform:translate(-50%,-50%);overflow:visible}.feature{position:absolute;top:68.5%;width:min(28vw,360px);color:var(--white)}.f-left{right:calc(50% + clamp(82px,9vw,145px));text-align:right}.f-right{left:calc(50% + clamp(82px,9vw,145px));text-align:left}.feature-icon{display:block;width:35px;height:38px;margin-bottom:17px}.f-left .feature-icon{margin-left:auto;margin-right:-4px}.f-right .feature-icon{margin-right:auto;margin-left:-3px}.feature h2{margin:0 0 9px;font:700 clamp(17px,1.45vw,23px)/1.02 UI,system-ui,sans-serif;letter-spacing:-.018em;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.4)}.feature h2 span{display:block}.feature p{direction:ltr;margin:0;font:400 clamp(11px,.95vw,14px)/1.4 UI,system-ui,sans-serif;color:var(--ink);text-shadow:0 1px 3px rgba(0,0,0,.35)}.home-actions{position:absolute;left:50%;bottom:4.4vh;transform:translateX(-50%);display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(520px,76vw);direction:ltr}.action{min-height:64px;border:1px solid rgba(247,245,239,.32);background:rgba(5,6,7,.58);backdrop-filter:blur(10px);color:var(--cream);padding:10px 15px;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:11px;text-align:right;cursor:pointer;transition:.2s}.action:hover{background:rgba(9,10,11,.76);border-color:rgba(247,245,239,.58)}.action-primary{border-color:rgba(214,82,58,.72);box-shadow:inset 0 -2px 0 var(--accent)}.action-num{grid-row:1/3;align-self:center;color:var(--accent);font:700 10px/1 UI;letter-spacing:.15em}.action b{font:700 16px/1.05 UI}.action small{font:400 11px/1.25 UI;color:var(--muted)}.rail-label{position:absolute;right:22px;top:50%;z-index:3;transform:translateY(-50%) rotate(90deg) translateX(50%);transform-origin:right top;direction:ltr;font:700 7px/1 UI;letter-spacing:.24em;color:rgba(247,245,239,.42);white-space:nowrap}
+.operation-view{z-index:10;display:grid;place-items:center;padding:max(86px,calc(env(safe-area-inset-top) + 74px)) 22px max(22px,env(safe-area-inset-bottom));direction:ltr}.operation-shell{width:min(980px,92vw);max-height:calc(100vh - 116px);overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(247,245,239,.35) transparent;background:linear-gradient(180deg,rgba(9,10,11,.74),rgba(9,10,11,.60));border:1px solid rgba(247,245,239,.22);backdrop-filter:blur(16px);box-shadow:0 28px 80px rgba(0,0,0,.36);padding:26px}.operation-head{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:start;margin-bottom:20px}.back{border:0;background:none;color:var(--cream);cursor:pointer;padding:3px 0;font:700 12px/1 UI;letter-spacing:.08em}.back span{color:var(--accent);margin-right:5px}.op-kicker,.label{display:block;direction:ltr;text-align:right;font:700 8px/1 UI;letter-spacing:.25em;color:var(--accent);margin-bottom:8px}.operation-head h2{margin:0;max-width:720px;font:800 clamp(27px,3.4vw,54px)/.95 Display,UI,sans-serif;text-transform:uppercase;color:var(--cream)}.code-box{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;display:flex;align-items:end;justify-content:space-between;gap:18px}.code{direction:ltr;text-align:left;font:800 clamp(40px,6vw,76px)/.9 Display,system-ui,sans-serif;letter-spacing:.14em;color:var(--cream);font-variant-numeric:tabular-nums}.code-actions,.picker-actions{display:flex;gap:8px;flex-wrap:wrap}.mini-btn,.cta{border:1px solid var(--line);background:var(--cream);color:#111315;min-height:40px;padding:9px 14px;font:700 12px/1 UI;cursor:pointer;transition:.18s}.mini-btn:hover,.cta:hover{transform:translateY(-1px)}.mini-btn.ghost,.cta.secondary{background:rgba(8,9,10,.52);color:var(--cream)}.status-line{min-height:44px;display:flex;align-items:center;gap:10px;color:var(--ink);font:400 13px/1.4 UI;border-bottom:1px solid rgba(247,245,239,.12)}.dot{background:#c79760}.dot.on{background:var(--ok);box-shadow:0 0 0 5px rgba(135,215,177,.12)}.dropzone{margin-top:17px;min-height:200px;border:1px dashed rgba(247,245,239,.34);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;padding:24px;transition:.2s;background:rgba(0,0,0,.16)}.dropzone.drag{border-color:var(--accent);background:rgba(214,82,58,.09)}.dropzone.disabled{opacity:.46}.upload-symbol{width:58px;height:58px;border:1px solid rgba(247,245,239,.33);display:grid;place-items:center;position:relative}.upload-symbol span,.upload-symbol i{position:absolute;background:var(--cream);display:block}.upload-symbol span{width:22px;height:2px}.upload-symbol i{height:22px;width:2px}.drop-copy b{display:block;font:700 18px/1.1 UI;margin-bottom:7px}.drop-copy small,.receive-tools small{display:block;color:var(--muted);font:400 12px/1.45 UI}.cta:disabled,.mini-btn:disabled{opacity:.35;cursor:not-allowed;transform:none}.queue{display:grid;gap:8px;margin-top:13px}.file-card{border:1px solid rgba(247,245,239,.16);background:rgba(0,0,0,.28);padding:12px 14px}.file-row{display:flex;align-items:center;justify-content:space-between;gap:14px}.file-main{min-width:0}.file-main b{display:block;max-width:640px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 13px/1.25 UI}.file-main small{color:var(--muted);font:400 10px/1.2 UI}.file-badge{white-space:nowrap;color:var(--ink);font:700 10px/1 UI}.bar{height:3px;background:rgba(247,245,239,.12);margin-top:10px;overflow:hidden}.bar i{display:block;width:0;height:100%;background:var(--accent);transition:width .15s}.download{display:inline-block;margin-top:9px;color:var(--cream);border-bottom:1px solid var(--accent);text-decoration:none;font:700 11px/1.2 UI;padding-bottom:2px}.join-block{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}.join-row{display:grid;grid-template-columns:1fr auto;gap:10px}.join-row input{direction:ltr;width:100%;height:66px;border:1px solid rgba(247,245,239,.36);background:rgba(0,0,0,.30);outline:none;color:var(--cream);text-align:center;font:800 clamp(30px,5vw,55px)/1 Display;letter-spacing:.18em}.join-row input:focus{border-color:var(--accent)}.receive-tools{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0 8px}.receive-tools b{display:block;font:700 18px/1.1 UI;margin-bottom:5px}.toast{position:fixed;z-index:99;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translate(-50%,18px);opacity:0;pointer-events:none;background:#111315;border:1px solid rgba(247,245,239,.24);color:var(--cream);padding:11px 15px;font:700 12px/1.2 UI;transition:.2s;box-shadow:0 12px 35px rgba(0,0,0,.35)}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:no-preference){.eyebrow{animation:riseIn .55s cubic-bezier(.33,.9,.35,1) .15s both}.headline span{animation:lineIn .9s cubic-bezier(.16,1,.3,1) both}.headline .hl1{animation-delay:.28s}.headline .hl2{animation-delay:.37s}.headline .hl3{animation-delay:.46s}.headline .hl4{animation-delay:.55s}.center-mark{animation:markIn .7s cubic-bezier(.2,.9,.25,1) .72s both}.f-left{animation:blockInL .75s cubic-bezier(.16,1,.3,1) .82s both}.f-right{animation:blockInR .75s cubic-bezier(.16,1,.3,1) .9s both}.home-actions{animation:actionsIn .65s cubic-bezier(.16,1,.3,1) 1.02s both}@keyframes riseIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@keyframes lineIn{0%{opacity:0;transform:translateY(.26em);clip-path:inset(100% -30% 0 -30%)}35%{opacity:1}90%{clip-path:inset(0 -30% -100% -30%)}100%{opacity:1;transform:none;clip-path:inset(-80% -30% -100% -30%)}}@keyframes actionsIn{from{opacity:0;transform:translate(-50%,6px)}to{opacity:1;transform:translate(-50%,0)}}@keyframes markIn{from{opacity:0;transform:translate(-50%,-50%) scale(.88)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}@keyframes blockInL{from{opacity:0;transform:translate(-12px,8px)}to{opacity:1;transform:none}}@keyframes blockInR{from{opacity:0;transform:translate(12px,8px)}to{opacity:1;transform:none}}}
 @media(min-width:610px) and (max-aspect-ratio:1/1){.eyebrow{top:10vh}.headline{top:13vh;font-size:clamp(58px,10.2vw,86px)}.center-mark{top:55%}.feature{top:auto;bottom:15%;width:31vw}.f-left{right:calc(50% + 78px)}.f-right{left:calc(50% + 78px)}.home-actions{bottom:3vh;width:min(580px,84vw)}.operation-shell{max-height:calc(100dvh - 124px)}}
 @media(max-width:609px){.frame{height:100vh;height:100dvh}.topbar{top:max(12px,env(safe-area-inset-top));left:max(14px,env(safe-area-inset-left));right:max(14px,env(safe-area-inset-right));height:44px}.brand-mark{width:34px;height:34px}.brand-copy b{font-size:17px}.brand-copy small{font-size:6px}.top-status{font-size:6.5px;letter-spacing:.15em}.eyebrow{top:10.2vh;font-size:clamp(7px,2.2vw,9.5px)}.headline{top:13.4vh;font-size:clamp(36px,12.7vw,56px);line-height:.88}.center-mark{top:47%;width:44px;height:44px}.feature{top:auto;width:calc(50% - 36px);bottom:18.5%}.f-left{right:calc(50% + 23px)}.f-right{left:calc(50% + 23px)}.feature-icon{width:30px;height:33px;margin-bottom:9px}.feature h2{font-size:clamp(13px,4vw,17px);margin-bottom:5px}.feature p{font-size:clamp(9.5px,2.8vw,12px);line-height:1.3}.home-actions{bottom:max(2.2vh,env(safe-area-inset-bottom));width:calc(100% - 28px);gap:7px}.action{min-height:58px;padding:8px 10px}.action b{font-size:14px}.action small{font-size:9px}.rail-label{display:none}.operation-view{padding:max(68px,calc(env(safe-area-inset-top) + 58px)) 10px max(10px,env(safe-area-inset-bottom))}.operation-shell{width:100%;max-height:calc(100dvh - 78px);padding:16px;background:rgba(9,10,11,.76)}.operation-head{grid-template-columns:1fr;gap:12px;margin-bottom:15px}.operation-head h2{font-size:clamp(25px,8vw,38px)}.back{justify-self:start}.code-box{align-items:stretch;flex-direction:column}.code{font-size:clamp(44px,15vw,66px);text-align:center}.code-actions{justify-content:center}.dropzone{grid-template-columns:1fr;text-align:center;justify-items:center;gap:12px;padding:20px 12px;min-height:215px}.picker-actions{justify-content:center}.file-main b{max-width:62vw}.join-row{grid-template-columns:1fr}.join-row .cta{height:48px}.receive-tools{align-items:flex-end}.toast{max-width:88vw;text-align:center}}
 @media(max-height:640px) and (orientation:landscape){.eyebrow{top:9vh}.headline{top:12vh;font-size:clamp(38px,7vh,58px)}.center-mark{top:57%;width:42px;height:42px}.feature{top:64%;bottom:auto}.home-actions{bottom:2vh}.action{min-height:48px}.feature p{display:none}.feature-icon{margin-bottom:7px}.operation-view{padding-top:70px}.operation-shell{max-height:calc(100vh - 80px)}}
 
 
-#abk-chat{position:fixed;bottom:22px;right:22px;z-index:9999;font-family:system-ui,sans-serif;direction:rtl;color:#f7f5ef}
+#abk-chat{position:fixed;bottom:22px;right:22px;z-index:9999;font-family:system-ui,sans-serif;direction:ltr;color:#f7f5ef}
 #abk-chat-toggle{background:#d6523a;color:white;border:0;border-radius:50px;padding:13px 18px;cursor:pointer;box-shadow:0 8px 24px #0007;font-size:20px}
 #abk-chat-count:not(:empty){background:#fff;color:#b43a2a;border-radius:20px;padding:1px 6px;font-size:12px}
 #abk-chat-box{width:min(350px,calc(100vw - 30px));height:min(470px,calc(100dvh - 110px));background:#16191c;border:1px solid #ffffff33;border-radius:16px;box-shadow:0 15px 55px #000b;overflow:hidden;display:flex;flex-direction:column;margin-bottom:10px}
@@ -50,18 +50,18 @@ button,input{font:inherit}.frame{position:fixed;inset:0;overflow:hidden;backgrou
 
   <main class="stage">
     <header class="topbar">
-      <button class="brand" id="brandHome" aria-label="ABK Transfer home">
+      <button class="brand" id="brandHome" aria-label="TR home">
         <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
           <circle cx="32" cy="32" r="25" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="106 52" transform="rotate(-18 32 32)"/>
           <path d="M16.7 42 26.2 19.5h5.2L39 42h-5.1l-2-6.1h-7.3L22.1 42h-5.4Zm9.3-11h4.4l-2.2-6.5L26 31Zm15-11.5h5v9.1l7.1-9.1h6.1L51 29.8 60 42h-6.1l-8-11.1V42h-5V19.5Z" fill="currentColor" stroke="none"/>
         </svg>
-        <span class="brand-copy"><b>ABK</b><small>TRANSFER</small></span>
+        <span class="brand-copy"><b>TR</b><small>TRANSFER</small></span>
       </button>
       <div class="top-status"><span class="status-dot"></span><span>DEVICE TO DEVICE</span></div>
     </header>
 
     <section id="home" class="view home-view">
-      <p class="eyebrow"><span>ABK TRANSFER</span></p>
+      <p class="eyebrow"><span>TR TRANSFER</span></p>
       <h1 class="headline" aria-label="Transfer that works as fast as you do">
         <span class="hl1">TRANSFER</span>
         <span class="hl2">THAT WORKS</span>
@@ -87,7 +87,7 @@ button,input{font:inherit}.frame{position:fixed;inset:0;overflow:hidden;backgrou
           </g>
         </svg>
         <h2><span>ONE CODE.</span><span>ANY DEVICE.</span></h2>
-        <p>كود واحد يربط الهاتف والكمبيوتر والتابلت، بدون حسابات أو خطوات معقدة.</p>
+        <p>One code connects your phone, computer, and tablet — no accounts or complicated steps.</p>
       </section>
 
       <section class="feature f-right">
@@ -102,40 +102,40 @@ button,input{font:inherit}.frame{position:fixed;inset:0;overflow:hidden;backgrou
           </g>
         </svg>
         <h2><span>FILES &amp;</span><span>FULL FOLDERS.</span></h2>
-        <p>اختر ملفات منفردة أو مجلدًا كاملًا وأرسله بنفس ترتيب المجلدات إلى الجهاز الآخر.</p>
+        <p>Select individual files or an entire folder and send it with the folder structure preserved.</p>
       </section>
 
       <div class="home-actions">
-        <button id="sendMode" class="action action-primary"><span class="action-num">01</span><b>إرسال</b><small>إنشاء كود وبدء النقل</small></button>
-        <button id="receiveMode" class="action"><span class="action-num">02</span><b>استقبال</b><small>إدخال كود جهاز الإرسال</small></button>
+        <button id="sendMode" class="action action-primary"><span class="action-num">01</span><b>Send</b><small>Generate Code & Start Transfer</small></button>
+        <button id="receiveMode" class="action"><span class="action-num">02</span><b>Receive</b><small>Enter Sender Code</small></button>
       </div>
     </section>
 
     <section id="sender" class="view operation-view hidden">
       <div class="operation-shell">
         <div class="operation-head">
-          <button class="back" type="button">رجوع <span>↗</span></button>
-          <div><span class="op-kicker">SEND / ABK TRANSFER</span><h2>شارك الكود ثم أرسل ملفاتك أو مجلدًا كاملًا.</h2></div>
+          <button class="back" type="button">Back <span>↗</span></button>
+          <div><span class="op-kicker">SEND / ABK TRANSFER</span><h2>Share the code, then send your files or an entire folder.</h2></div>
         </div>
 
         <div class="code-box">
           <div><span class="label">CONNECTION CODE</span><div id="roomCode" class="code">---</div></div>
           <div class="code-actions">
-            <button id="copyCode" class="mini-btn">نسخ الكود</button>
-            <button id="copyLink" class="mini-btn ghost">نسخ رابط الاستقبال</button>
+            <button id="copyCode" class="mini-btn">Copy Code</button>
+            <button id="copyLink" class="mini-btn ghost">Copy Receive Link</button>
           </div>
         </div>
 
-        <div class="status-line"><span id="sendDot" class="dot"></span><span id="sendStatus">بانتظار الجهاز الآخر...</span></div>
+        <div class="status-line"><span id="sendDot" class="dot"></span><span id="sendStatus">Waiting for the other device...</span></div>
 
         <div id="dropZone" class="dropzone disabled">
           <input id="fileInput" type="file" multiple hidden>
           <input id="folderInput" type="file" webkitdirectory directory multiple hidden>
           <div class="upload-symbol" aria-hidden="true"><span></span><i></i></div>
-          <div class="drop-copy"><b>اختر ما تريد إرساله</b><small>ملفات منفردة، مجلد كامل، أو اسحب المحتوى هنا</small></div>
+          <div class="drop-copy"><b>Choose What to Send</b><small>Individual files, an entire folder, or drag and drop here</small></div>
           <div class="picker-actions">
-            <button id="chooseFiles" class="cta" disabled>اختيار ملفات</button>
-            <button id="chooseFolder" class="cta secondary" disabled>اختيار مجلد كامل</button>
+            <button id="chooseFiles" class="cta" disabled>Choose Files</button>
+            <button id="chooseFolder" class="cta secondary" disabled>Choose Folder</button>
           </div>
         </div>
 
@@ -146,23 +146,23 @@ button,input{font:inherit}.frame{position:fixed;inset:0;overflow:hidden;backgrou
     <section id="receiver" class="view operation-view hidden">
       <div class="operation-shell">
         <div class="operation-head">
-          <button class="back" type="button">رجوع <span>↗</span></button>
-          <div><span class="op-kicker">RECEIVE / ABK TRANSFER</span><h2>أدخل كود الاتصال واستقبل الملفات فورًا.</h2></div>
+          <button class="back" type="button">Back <span>↗</span></button>
+          <div><span class="op-kicker">RECEIVE / ABK TRANSFER</span><h2>Enter the connection code to receive files instantly.</h2></div>
         </div>
 
         <div id="joinBlock" class="join-block">
           <span class="label">CONNECTION CODE</span>
           <div class="join-row">
             <input id="joinCode" inputmode="numeric" autocomplete="one-time-code" maxlength="3" placeholder="000" aria-label="Connection code">
-            <button id="joinBtn" class="cta">اتصال</button>
+            <button id="joinBtn" class="cta">Connect</button>
           </div>
         </div>
 
         <div id="receiveBlock" class="hidden">
-          <div class="status-line success"><span class="dot on"></span><span id="receiveStatus">متصل — جاهز للاستقبال</span></div>
+          <div class="status-line success"><span class="dot on"></span><span id="receiveStatus">Connected — Ready to Receive</span></div>
           <div class="receive-tools">
-            <div><b>الملفات الواردة</b><small>يتم إظهار كل ملف عند اكتمال استلامه.</small></div>
-            <button id="saveAll" class="mini-btn ghost" disabled>حفظ الكل</button>
+            <div><b>Incoming Files</b><small>Each file appears here when received.</small></div>
+            <button id="saveAll" class="mini-btn ghost" disabled>Save All</button>
           </div>
           <div id="receivedFiles" class="queue"></div>
         </div>
@@ -273,8 +273,8 @@ function resetConnection(){
   currentIncoming=null; incomingChunks=[]; receivedBytes=0; revokeCompleted();
   $('#sendQueue').innerHTML=''; $('#receivedFiles').innerHTML=''; $('#roomCode').textContent='---'; $('#joinCode').value='';
   $('#joinBlock').classList.remove('hidden'); $('#receiveBlock').classList.add('hidden'); setSendingEnabled(false);
-  $('#sendDot').classList.remove('on'); $('#sendStatus').textContent='بانتظار الجهاز الآخر...';
-  $('#joinBtn').disabled=false; $('#joinBtn').textContent='اتصال';
+  $('#sendDot').classList.remove('on'); $('#sendStatus').textContent='Waiting for the other device...';
+  $('#joinBtn').disabled=false; $('#joinBtn').textContent='Connect';
 }
 
 $('#brandHome').onclick=()=>{resetConnection();show(home)};
@@ -285,7 +285,7 @@ function randomCode(){ return String(Math.floor(100 + Math.random()*900)); }
 $('#sendMode').onclick=async()=>{
   resetConnection(); show(sender); role='sender'; roomCode=randomCode(); $('#roomCode').textContent=roomCode;
   try{ await startRealtime(); }
-  catch(e){ console.error(e); toast('تعذر إنشاء كود الاتصال'); }
+  catch(e){ console.error(e); toast('Could not create a connection code'); }
 };
 
 $('#receiveMode').onclick=()=>{
@@ -294,18 +294,18 @@ $('#receiveMode').onclick=()=>{
   if(q) $('#joinCode').value=q.replace(/\D/g,'').slice(0,3);
 };
 
-async function copyText(text,msg){ try{await navigator.clipboard.writeText(text);toast(msg)}catch{toast('تعذر النسخ تلقائيًا')} }
-$('#copyCode').onclick=()=>roomCode&&copyText(roomCode,'تم نسخ الكود');
-$('#copyLink').onclick=()=>{ if(!roomCode)return; const u=new URL(location.href);u.search='';u.searchParams.set('join',roomCode);copyText(u.toString(),'تم نسخ رابط الاستقبال'); };
+async function copyText(text,msg){ try{await navigator.clipboard.writeText(text);toast(msg)}catch{toast('Could not copy automatically')} }
+$('#copyCode').onclick=()=>roomCode&&copyText(roomCode,'Code copied');
+$('#copyLink').onclick=()=>{ if(!roomCode)return; const u=new URL(location.href);u.search='';u.searchParams.set('join',roomCode);copyText(u.toString(),'Receive link copied'); };
 $('#joinCode').addEventListener('input',e=>e.target.value=e.target.value.replace(/\D/g,'').slice(0,3));
 $('#joinCode').addEventListener('keydown',e=>{if(e.key==='Enter')$('#joinBtn').click()});
 $('#joinBtn').onclick=async()=>{
-  const code=$('#joinCode').value.trim(); if(code.length!==3)return toast('أدخل كودًا من 3 أرقام');
-  roomCode=code; role='receiver'; $('#joinBtn').disabled=true; $('#joinBtn').textContent='جاري الاتصال...';
+  const code=$('#joinCode').value.trim(); if(code.length!==3)return toast('Enter a 3-digit code');
+  roomCode=code; role='receiver'; $('#joinBtn').disabled=true; $('#joinBtn').textContent='Connecting...';
   try{
     await startRealtime();
-    setTimeout(()=>{ if(!$('#joinBlock').classList.contains('hidden')){ $('#joinBtn').disabled=false; $('#joinBtn').textContent='اتصال'; toast('لم يتم العثور على جهاز الإرسال بعد'); } },5000);
-  }catch(e){ console.error(e); $('#joinBtn').disabled=false; $('#joinBtn').textContent='اتصال'; toast('تعذر الاتصال الآن'); }
+    setTimeout(()=>{ if(!$('#joinBlock').classList.contains('hidden')){ $('#joinBtn').disabled=false; $('#joinBtn').textContent='Connect'; toast('Sender not found yet'); } },5000);
+  }catch(e){ console.error(e); $('#joinBtn').disabled=false; $('#joinBtn').textContent='Connect'; toast('Could not connect right now'); }
 };
 
 function sendBroadcast(event,payload){
@@ -317,14 +317,14 @@ async function handleRealtimeBroadcast(event,payload){
   if(payload?.id===selfId || payload?.from===role)return;
   if(event==='hello'){
     if(role!=='sender' || payload?.from!=='receiver')return;
-    $('#sendDot').classList.add('on'); $('#sendStatus').textContent='تم العثور على الجهاز الآخر — جاري إنشاء اتصال مباشر...';
+    $('#sendDot').classList.add('on'); $('#sendStatus').textContent='Other device found — establishing a direct connection...';
     await sendBroadcast('hello-ack',{});
-    if(!pc || ['failed','closed'].includes(pc.connectionState)){ try{await createSenderPeer()}catch(e){console.warn(e);toast('تعذر إنشاء الاتصال المباشر')} }
+    if(!pc || ['failed','closed'].includes(pc.connectionState)){ try{await createSenderPeer()}catch(e){console.warn(e);toast('Could not establish a direct connection')} }
   }else if(event==='hello-ack'){
     if(role!=='receiver' || payload?.from!=='sender')return;
     $('#joinBlock').classList.add('hidden'); $('#receiveBlock').classList.remove('hidden');
-    $('#joinBtn').disabled=false; $('#joinBtn').textContent='اتصال';
-    $('#receiveStatus').textContent='تم العثور على جهاز الإرسال — جاري إنشاء اتصال مباشر...';
+    $('#joinBtn').disabled=false; $('#joinBtn').textContent='Connect';
+    $('#receiveStatus').textContent='Sender found — establishing a direct connection...';
   }else if(event==='signal'){
     try{await handleSignal(payload?.data)}catch(e){console.warn('signal',e)}
   }else if(event==='message'){
@@ -351,13 +351,13 @@ function basePeer(){
     const st=pc.connectionState;
     if(st==='connected'){
       transport='webrtc';
-      if(role==='sender'){ setSendingEnabled(true); $('#sendDot').classList.add('on'); $('#sendStatus').textContent='متصل مباشرة — جاهز لإرسال الملفات والمجلدات'; }
-      else $('#receiveStatus').textContent='متصل مباشرة — جاهز للاستقبال';
+      if(role==='sender'){ setSendingEnabled(true); $('#sendDot').classList.add('on'); $('#sendStatus').textContent='Connected directly — Ready to send files and folders'; }
+      else $('#receiveStatus').textContent='Connected directly — Ready to receive';
     }
     if(['failed','disconnected','closed'].includes(st) && roomCode){
       transport='pending'; setSendingEnabled(false);
-      if(role==='sender') $('#sendStatus').textContent='تعذر الاتصال المباشر — اطلب من الجهاز الآخر إعادة الاتصال';
-      else $('#receiveStatus').textContent='انقطع الاتصال المباشر — أعد الاتصال بالكود';
+      if(role==='sender') $('#sendStatus').textContent='Direct connection failed — ask the other device to reconnect';
+      else $('#receiveStatus').textContent='Direct connection lost — reconnect using the code';
     }
   };
 }
@@ -394,12 +394,12 @@ function bindChannel(ch){
   ch.bufferedAmountLowThreshold=1024*1024;
   ch.onopen=()=>{
     transport='webrtc';
-    if(role==='sender'){setSendingEnabled(true);$('#sendStatus').textContent='متصل مباشرة — جاهز لإرسال الملفات والمجلدات'}
-    else $('#receiveStatus').textContent='متصل مباشرة — جاهز للاستقبال';
+    if(role==='sender'){setSendingEnabled(true);$('#sendStatus').textContent='Connected directly — Ready to send files and folders'}
+    else $('#receiveStatus').textContent='Connected directly — Ready to receive';
   };
   ch.onclose=()=>{
     transport='pending';setSendingEnabled(false);
-    if(role==='sender'&&roomCode)$('#sendStatus').textContent='انقطع الاتصال المباشر — أعد توصيل الجهاز الآخر';
+    if(role==='sender'&&roomCode)$('#sendStatus').textContent='Direct connection lost — reconnect the other device';
   };
   ch.onmessage=e=>{
     if(typeof e.data==='string'){
@@ -445,15 +445,15 @@ async function walkEntry(entry,prefix,out){
   if(entry.isDirectory){const next=`${prefix}${entry.name}/`;const reader=entry.createReader();while(true){const batch=await new Promise((resolve,reject)=>reader.readEntries(resolve,reject));if(!batch.length)break;for(const child of batch)await walkEntry(child,next,out)}}
 }
 
-function cardFor(container,id,name,size,state='جاهز'){
+function cardFor(container,id,name,size,state='Ready'){
   const div=document.createElement('div');div.className='file-card';div.id=`file-${id}`;
   div.innerHTML=`<div class="file-row"><div class="file-main"><b></b><small></small></div><span class="file-badge"></span></div><div class="bar"><i></i></div>`;
   div.querySelector('b').textContent=name;div.querySelector('small').textContent=fmt(size);div.querySelector('.file-badge').textContent=state;container.appendChild(div);return div;
 }
 function setProgress(id,pct,state){const el=document.getElementById(`file-${id}`);if(!el)return;el.querySelector('.bar i').style.width=`${Math.max(0,Math.min(100,pct))}%`;if(state)el.querySelector('.file-badge').textContent=state}
 function enqueueFiles(entries){
-  if(!entries.length||!canSend())return toast('انتظر اتصال الجهاز الآخر');
-  for(const item of entries){const file=item.file||item;const path=safePath(item.path||file.webkitRelativePath||file.name);const id=crypto.randomUUID();sendQueue.push({id,file,path});cardFor($('#sendQueue'),id,path,file.size,'في الانتظار')}
+  if(!entries.length||!canSend())return toast('Waiting for the other device to connect');
+  for(const item of entries){const file=item.file||item;const path=safePath(item.path||file.webkitRelativePath||file.name);const id=crypto.randomUUID();sendQueue.push({id,file,path});cardFor($('#sendQueue'),id,path,file.size,'Waiting')}
   pumpQueue();
 }
 async function waitForBuffer(){while(channel&&channel.bufferedAmount>4*1024*1024)await sleep(35)}
@@ -465,7 +465,7 @@ async function pumpQueue(){
       const {id,file,path}=sendQueue.shift();
       const meta={type:'file-start',id,name:basename(path),path,size:file.size,mime:file.type||'application/octet-stream'};
       channel.send(JSON.stringify(meta));
-      const chunkSize=64*1024;let offset=0;setProgress(id,0,'إرسال مباشر');
+      const chunkSize=64*1024;let offset=0;setProgress(id,0,'Sending');
       while(offset<file.size){
         const chunk=await file.slice(offset,offset+chunkSize).arrayBuffer();
         await waitForBuffer();
@@ -474,16 +474,16 @@ async function pumpQueue(){
         offset+=chunk.byteLength;setProgress(id,file.size?offset/file.size*100:100,`${Math.floor(file.size?offset/file.size*100:100)}%`);
       }
       channel.send(JSON.stringify({type:'file-end',id}));
-      setProgress(id,100,'تم الإرسال ✓');window.ABKChat?.notify('sent');
+      setProgress(id,100,'Sent ✓');window.ABKChat?.notify('sent');
     }
-  }catch(e){console.error(e);toast('توقف الاتصال أثناء الإرسال — أعد الاتصال ثم اختر الملف مرة أخرى')}
+  }catch(e){console.error(e);toast('Connection interrupted during transfer — reconnect and select the file again')}
   sending=false;
 }
 
-function beginIncoming(m,mode){currentIncoming=m;incomingChunks=[];receivedBytes=0;if(mode==='relay')$('#receiveStatus').textContent='متصل — استقبال آمن عبر الخادم';cardFor($('#receivedFiles'),m.id,m.path||m.name,m.size,'جاري الاستقبال')}
+function beginIncoming(m,mode){currentIncoming=m;incomingChunks=[];receivedBytes=0;if(mode==='relay')$('#receiveStatus').textContent='Connected — secure server relay';cardFor($('#receivedFiles'),m.id,m.path||m.name,m.size,'Receiving...')}
 function finishIncoming(m){
   const blob=new Blob(incomingChunks,{type:currentIncoming?.mime||'application/octet-stream'});const url=URL.createObjectURL(blob);const path=safePath(currentIncoming?.path||currentIncoming?.name||'file');
-  setProgress(m.id,100,'تم الاستقبال ✓');const el=document.getElementById(`file-${m.id}`);const a=document.createElement('a');a.className='download';a.href=url;a.download=basename(path);a.textContent='حفظ الملف';el?.appendChild(a);
+  setProgress(m.id,100,'Received ✓');const el=document.getElementById(`file-${m.id}`);const a=document.createElement('a');a.className='download';a.href=url;a.download=basename(path);a.textContent='Download File';el?.appendChild(a);
   completedFiles.set(m.id,{path,blob,url});window.ABKChat?.notify('file');$('#saveAll').disabled=false;currentIncoming=null;incomingChunks=[];receivedBytes=0;
 }
 async function onChannelMessage(e){
@@ -500,10 +500,10 @@ $('#saveAll').onclick=async()=>{
         for(let i=0;i<parts.length-1;i++)dir=await dir.getDirectoryHandle(safeSegment(parts[i]),{create:true});
         const handle=await dir.getFileHandle(safeSegment(parts.at(-1)),{create:true});const w=await handle.createWritable();await w.write(item.blob);await w.close();
       }
-      return toast(`تم حفظ ${completedFiles.size} ملف/ملفات`);
+      return toast(`Saved ${completedFiles.size} file(s)`);
     }catch(e){if(e?.name==='AbortError')return;console.warn(e)}
   }
-  toast('المتصفح لا يدعم حفظ المجلد مباشرة — سيتم تنزيل الملفات منفردة');
+  toast('Your browser cannot save folders directly — files will be downloaded individually');
   for(const item of completedFiles.values()){const a=document.createElement('a');a.href=item.url;a.download=basename(item.path);document.body.appendChild(a);a.click();a.remove();await sleep(350)}
 };
 
@@ -516,10 +516,10 @@ const initialJoin=new URLSearchParams(location.search).get('join');if(initialJoi
 let audio,unread=0,open=false;
 const style=document.createElement('link');style.rel='stylesheet';style.href='/chat.css?v=1';document.head.append(style);
 const panel=document.createElement('aside');panel.id='abk-chat';panel.innerHTML=`
-<button id="abk-chat-toggle" aria-label="فتح المحادثة">💬 <span id="abk-chat-count"></span></button>
-<div id="abk-chat-box" hidden><div class="abk-chat-head"><b>💬 محادثة ABK</b><button id="abk-chat-close" aria-label="إغلاق">✕</button></div>
+<button id="abk-chat-toggle" aria-label="Open chat">💬 <span id="abk-chat-count"></span></button>
+<div id="abk-chat-box" hidden><div class="abk-chat-head"><b>💬 TR Chat</b><button id="abk-chat-close" aria-label="Close">✕</button></div>
 <div id="abk-chat-messages" role="log" aria-live="polite"></div>
-<form id="abk-chat-form"><input id="abk-chat-input" maxlength="2000" autocomplete="off" placeholder="اكتب رسالتك..." aria-label="الرسالة"><button type="submit">إرسال ➤</button></form>
+<form id="abk-chat-form"><input id="abk-chat-input" maxlength="2000" autocomplete="off" placeholder="Type your message..." aria-label="Message"><button type="submit">Send ➤</button></form>
 </div>`;
 document.body.append(panel);
 const $=s=>panel.querySelector(s), log=$('#abk-chat-messages'),box=$('#abk-chat-box');
@@ -535,7 +535,7 @@ function sound(kind){
 function add(message,mine){
  const row=document.createElement('div');row.className='abk-msg '+(mine?'mine':'theirs');
  const content=document.createElement('span');content.textContent=message;
- const time=document.createElement('small');time.textContent=new Date().toLocaleTimeString('ar',{hour:'2-digit',minute:'2-digit'});
+ const time=document.createElement('small');time.textContent=new Date().toLocaleTimeString('en',{hour:'2-digit',minute:'2-digit'});
  row.append(content,time);log.append(row);log.scrollTop=log.scrollHeight;
 }
 function toggle(force){open=force??!open;box.hidden=!open;if(open){unread=0;$('#abk-chat-count').textContent='';$('#abk-chat-input').focus()}}
@@ -543,12 +543,12 @@ $('#abk-chat-toggle').onclick=()=>toggle();$('#abk-chat-close').onclick=()=>togg
 document.addEventListener('pointerdown',()=>{try{audio ||= new (window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume().catch(()=>{})}catch{}},{once:true});
 $('#abk-chat-form').onsubmit=async e=>{
  e.preventDefault();const input=$('#abk-chat-input'),message=input.value.trim();if(!message)return;
- if(!roomCode||!role){toast('اتصل بالجهاز الآخر أولًا');return}
+ if(!roomCode||!role){toast('Connect to the other device first');return}
  const payload={type:'chat',id:crypto.randomUUID(),text:message};
  try{
   // Relay is independent of the file-transfer data channel and works in both directions.
   await relaySend(payload);add(message,true);sound('sent');input.value='';
- }catch(err){toast('تعذر إرسال الرسالة، حاول مرة أخرى')}
+ }catch(err){toast('Could not send the message. Please try again.')}
 };
 window.ABKChat={
  receive(m){
