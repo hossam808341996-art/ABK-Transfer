@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ar">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a1020">
-<meta name="description" content="ABK Design: انقل ملفاتك بين جهازين بكود من 3 أرقام مع دردشة داخلية.">
+<meta name="description" content="TR: Transfer files between two devices using a 3-digit code and built-in chat.">
 <title>ABK Design</title>
 <style>[hidden]{display:none!important}html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;600;700&display=swap">
@@ -184,7 +184,7 @@ footer{border-top:1px solid var(--line);padding-block:18px;color:var(--muted);fo
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
-<div id="app" dir="rtl" lang="ar">
+<div id="app" dir="ltr" lang="en">
   <div class="wrap">
     <header class="top">
       <button class="brand" id="homeBtn" type="button" aria-label="ABK Design">
@@ -373,8 +373,8 @@ curMode:"Current mode",sessCode:"Session code",wantMode:"Requested mode",endSwit
 noBC:"",noServer:"Can't reach the server. Check your connection and retry.",rate:"Too many attempts. Wait a minute and retry.",busy:"This code is already paired with another device.",save:"Save",foot:"HTTPS connection when deployed · no account"}
 };
 var $=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
-var app=$("#app"),lang="ar",CH=32768,sleep=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
-try{lang=localStorage.getItem("abk-lang")||"ar"}catch(e){}
+var app=$("#app"),lang="en",CH=32768,sleep=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
+try{localStorage.setItem("abk-lang","en")}catch(e){}
 var S={mode:null,code:null,connected:false,peer:null,id:Math.random().toString(36).slice(2),paused:false,queue:[],pumping:false,incoming:{},unread:0,tab:"files",view:"home",sent:0,sentBytes:0,got:0,gotBytes:0,hadMsgs:false};
 var ICE=[{urls:"stun:stun.l.google.com:19302"},{urls:"stun:stun1.l.google.com:19302"}];
 var T={ws:null,pc:null,dc:null,mode:null,hdr:null,timer:null,chain:Promise.resolve()};
@@ -472,12 +472,12 @@ function applyLang(){
   app.dir=lang==="ar"?"rtl":"ltr";app.lang=lang;
   $$("[data-i18n]").forEach(function(e){e.textContent=t(e.dataset.i18n)});
   $$("[data-i18n-ph]").forEach(function(e){e.placeholder=t(e.dataset.i18nPh)});
-  $("#langBtn").textContent=lang==="ar"?"EN":"ع";
+  $("#langBtn").style.display="none";
   var fl=lang==="ar"?"":"scaleX(-1)";
   $$(".mode .go svg,[data-back] svg,#sendIco").forEach(function(s){s.style.transform=fl});
   render();
 }
-$("#langBtn").onclick=function(){lang=lang==="ar"?"en":"ar";try{localStorage.setItem("abk-lang",lang)}catch(e){}applyLang()};
+$("#langBtn").style.display="none";
 $("#themeBtn").onclick=function(){
   var r=document.documentElement,cur=r.dataset.theme;
   if(!cur)cur=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";
