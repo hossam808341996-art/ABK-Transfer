@@ -1,4 +1,4 @@
-# ABK Transfer — نسخة جاهزة للرفع إلى Render
+# Z1 — نسخة جاهزة للرفع إلى Render
 
 مشروع نقل ملفات ودردشة بين جهازين باستخدام **Node.js + Express + WebSocket (ws) + WebRTC**، بواجهة عربية/إنجليزية من دون تسجيل حساب. هذا المجلد جاهز للرفع إلى GitHub ثم النشر بوصفه **Web Service** على Render.
 
@@ -15,10 +15,10 @@
 ## الطريقة الأسهل للنشر
 
 1. فك ضغط الملف `ABK_Transfer_Ready_For_Render.zip`.
-2. أنشئ مستودعًا **Private** جديدًا على [GitHub](https://github.com/new) باسم `abk-transfer` (أو أي اسم تختاره).
+2. أنشئ مستودعًا **Private** جديدًا على [GitHub](https://github.com/new) باسم `z1` (أو أي اسم تختاره).
 3. ارفع **الملفات الموجودة داخل مجلد `abk`** إلى جذر المستودع، وليس ملف ZIP نفسه. يجب أن يكون `package.json` و`render.yaml` في الجذر و`index.html` داخل `public/`.
 4. افتح [Render Dashboard](https://dashboard.render.com)، اختر **New > Blueprint**، واربط مستودع GitHub. ملف `render.yaml` يتعرف على إعدادات خادم Node تلقائيًا.
-5. وافق على نشر خدمة **abk-transfer** بخطة **Free** إذا كانت متاحة لحسابك.
+5. وافق على نشر خدمة **z1** بخطة **Free** إذا كانت متاحة لحسابك.
 6. عند نجاح النشر، ستجد **الرابط الحقيقي الخاص بك** في لوحة Render وينتهي عادةً بـ `.onrender.com`. افتحه من جهازين، واختر إرسال في أحدهما واستقبال في الآخر.
 
 ### النشر اليدوي بدل Blueprint

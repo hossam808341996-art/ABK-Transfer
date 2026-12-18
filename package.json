@@ -1,8 +1,8 @@
 {
-  "name": "abk-transfer",
+  "name": "z1",
   "version": "1.0.1",
   "private": true,
-  "description": "ABK - real-time peer-to-peer file transfer and chat",
+  "description": "Z1 - real-time peer-to-peer file transfer and chat",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

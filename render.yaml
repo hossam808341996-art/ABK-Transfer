@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: abk-transfer
+    name: z1
     runtime: node
     plan: free
     buildCommand: npm install --omit=dev

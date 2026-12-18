@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="ar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a1020">
-<meta name="description" content="Z1: Transfer files between two devices using a 3-digit code and built-in chat.">
+<meta name="description" content="Z1: انقل ملفاتك بين جهازين بكود من 3 أرقام مع دردشة داخلية.">
 <title>Z1</title>
 <style>[hidden]{display:none!important}html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;600;700&display=swap">
@@ -184,16 +184,7 @@ footer{border-top:1px solid var(--line);padding-block:18px;color:var(--muted);fo
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
-<!-- Z1 visual extension; other deployments retain their current skin. -->
-<script>
-(function(){
-  var host=location.hostname;
-  if(host==="z1-sz74.onrender.com"||host==="localhost"||host==="127.0.0.1")document.documentElement.setAttribute("data-skin","z1");
-})();
-</script>
-<link rel="stylesheet" href="/z1-theme.css">
-
-<div id="app" dir="ltr" lang="en">
+<div id="app" dir="rtl" lang="ar">
   <div class="wrap">
     <header class="top">
       <button class="brand" id="homeBtn" type="button" aria-label="Z1">
@@ -382,8 +373,8 @@ curMode:"Current mode",sessCode:"Session code",wantMode:"Requested mode",endSwit
 noBC:"",noServer:"Can't reach the server. Check your connection and retry.",rate:"Too many attempts. Wait a minute and retry.",busy:"This code is already paired with another device.",save:"Save",foot:"HTTPS connection when deployed · no account"}
 };
 var $=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
-var app=$("#app"),lang="en",CH=32768,sleep=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
-try{var savedLang=localStorage.getItem("abk-lang");if(savedLang==="ar"||savedLang==="en")lang=savedLang}catch(e){}
+var app=$("#app"),lang="ar",CH=32768,sleep=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
+try{lang=localStorage.getItem("abk-lang")||"ar"}catch(e){}
 var S={mode:null,code:null,connected:false,peer:null,id:Math.random().toString(36).slice(2),paused:false,queue:[],pumping:false,incoming:{},unread:0,tab:"files",view:"home",sent:0,sentBytes:0,got:0,gotBytes:0,hadMsgs:false};
 var ICE=[{urls:"stun:stun.l.google.com:19302"},{urls:"stun:stun1.l.google.com:19302"}];
 var T={ws:null,pc:null,dc:null,mode:null,hdr:null,timer:null,chain:Promise.resolve()};
@@ -478,10 +469,10 @@ function post(m){if(!S.connected)return;sendRaw(JSON.stringify(m))}
 
 /* language + theme */
 function applyLang(){
-  document.documentElement.dir=app.dir=lang==="ar"?"rtl":"ltr";document.documentElement.lang=app.lang=lang;
+  app.dir=lang==="ar"?"rtl":"ltr";app.lang=lang;
   $$("[data-i18n]").forEach(function(e){e.textContent=t(e.dataset.i18n)});
   $$("[data-i18n-ph]").forEach(function(e){e.placeholder=t(e.dataset.i18nPh)});
-  var lb=$("#langBtn");lb.textContent=lang==="ar"?"EN":"عربي";lb.title=lang==="ar"?"Switch to English":"التبديل إلى العربية";lb.setAttribute("aria-label",lb.title);
+  $("#langBtn").textContent=lang==="ar"?"EN":"ع";
   var fl=lang==="ar"?"":"scaleX(-1)";
   $$(".mode .go svg,[data-back] svg,#sendIco").forEach(function(s){s.style.transform=fl});
   render();
@@ -532,8 +523,8 @@ function render(){
   $("#chatIn").disabled=!S.connected;$("#chatSend").disabled=!S.connected;
   var rc=S.mode==="recv"&&S.connected;
   $("#rJoin").hidden=rc;$("#rReady").hidden=!rc;
-  if(!$("#sendList").children.length||$("#sendList > .empty"))$("#sendList").innerHTML='<p class="empty">'+t("noSend")+'</p>';
-  if(!$("#recvList").children.length||$("#recvList > .empty"))$("#recvList").innerHTML='<p class="empty">'+t("noRecv")+'</p>';
+  if(!$("#sendList").children.length)$("#sendList").innerHTML='<p class="empty">'+t("noSend")+'</p>';
+  if(!$("#recvList").children.length)$("#recvList").innerHTML='<p class="empty">'+t("noRecv")+'</p>';
   var ms=$("#msgs");
   if(!S.hadMsgs){ms.innerHTML='<div class="cempty"><svg class="i" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span>'+(S.connected?t("chatEmpty"):t("chatLocked"))+'</span></div>'}
   placeChat();updUnread();
@@ -692,7 +683,7 @@ function handle(m){
       var img=document.createElement("img");img.alt="";img.src=url;
       inc.row.thumb.textContent="";inc.row.thumb.appendChild(img);
     }
-    var a=document.createElement("a");a.href=url;a.download=inc.name;a.className="btn sm";a.dataset.i18n="save";a.textContent=t("save");
+    var a=document.createElement("a");a.href=url;a.download=inc.name;a.className="btn sm";a.textContent=t("save");
     inc.row.root.appendChild(a);inc.row.root.style.gridTemplateColumns="44px 1fr auto auto";
     inc.parts=[];S.got++;S.gotBytes+=inc.size;sys(t("sysGot")+inc.name);render();
   }
