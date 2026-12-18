@@ -184,6 +184,15 @@ footer{border-top:1px solid var(--line);padding-block:18px;color:var(--muted);fo
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
+<!-- Z1 visual extension; other deployments retain their current skin. -->
+<script>
+(function(){
+  var host=location.hostname;
+  if(host==="z1-sz74.onrender.com"||host==="localhost"||host==="127.0.0.1")document.documentElement.setAttribute("data-skin","z1");
+})();
+</script>
+<link rel="stylesheet" href="/z1-theme.css">
+
 <div id="app" dir="ltr" lang="en">
   <div class="wrap">
     <header class="top">
