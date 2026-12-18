@@ -144,4 +144,4 @@ setInterval(() => {
   }
 }, 30000).unref();
 
-server.listen(PORT, "0.0.0.0", () => console.log("ABK Design listening on " + PORT));
+server.listen(PORT, "0.0.0.0", () => console.log("Z1 listening on " + PORT));
